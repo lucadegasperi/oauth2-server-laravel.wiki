@@ -1,6 +1,6 @@
 This package comes with a series of tools to help you protect your API endpoints using OAuth 2.0. This tools include the access token verification and the permissions verification. First let's talk about defining permissions (scopes).
 
-### Defining Scopes
+### Defining scopes
 In the context of OAuth, scopes are the part of your API the client (the third-party application) is trying to access. You can think of them as a sort of permission the client asks to have. Scopes are completely arbitrary string you define. When using this package, all your scopes should be saved into the ```oauth_scopes``` table.
 When a client asks for an access token he'll pass the scopes he needs in order to work. The authorization server will then verify the scopes exist and the client has the right to use them.
 > Using scopes is optional, but any non trivial application will benefit from them.
