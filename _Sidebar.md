@@ -1,6 +1,6 @@
 1. [Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Installation)
 2. [Configuration-Options](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options)
-3. Securing your API endpoints
+3. [Securing your API endpoints](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints)
 4. Issuing access tokens
     1. Password grant type
     2. Auth Code grant type
