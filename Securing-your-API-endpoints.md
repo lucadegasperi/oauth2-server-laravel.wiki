@@ -15,7 +15,7 @@ Route::get('protected-resource', ['before' => 'oauth', function() {
 ```
 This filter will allow the access to the protected resource to any client with a valid access token. It will also send the client an error if he hasn't provided a valid access token. If you want to limit the access to the resource only to clients with certain permissions, here's where scopes come in handy.
 
-### Checking for permission
+### Checking the scopes
 Every access token is tied to the client, the resource owner and the scopes it can access. To check if the client can access a resource with its permission, use the ```oauth``` filter with the optional arguments. This will check the validity of the access token and the permissions.
 
 ```php
