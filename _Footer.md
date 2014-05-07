@@ -1,1 +1,0 @@
-[Installation &rarr;](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Installation)
