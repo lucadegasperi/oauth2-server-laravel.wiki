@@ -1,0 +1,1 @@
+The file in ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.php``` contains plenty of options you can use to configure your OAuth 2.0 server implementation to suit the needs of your business. Here's the explanation for them.
