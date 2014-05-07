@@ -10,3 +10,6 @@ This wiki will guide you trough all the things you need to successfully integrat
     4. Implicit grant type
     5. Refresh Token grant type
 
+***
+[Installation &rarr;](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Installation)
+
