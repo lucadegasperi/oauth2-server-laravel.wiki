@@ -17,18 +17,23 @@ options: ```true``` or ```false```
 
 default: ```false```
 
+Wether or not the scope parameter is required in the query string. The scope(s) reflects the type of permission the client wants to access on user's behalf. 
+
 
 ### ```scope_delimiter```
 options: ```string```
 
 default ```','```
 
+The separator used to split the different scopes provided in the query string when multiple scopes are provided.
 
 
 ### ```default_scope```
 options: ```string``` or ```null```
 
 default: ```null```
+
+This option indicates the default scope each access token request has when no scope parameter is provided in the query string. ```null``` means the requests have no default scope.
 
 
 ### ```access_token_ttl```
