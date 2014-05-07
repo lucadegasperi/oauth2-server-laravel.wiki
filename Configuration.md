@@ -31,4 +31,38 @@ options: ```string``` or ```null```
 default: ```null```
 
 
+### ```access_token_ttl```
+options: ```integer```
 
+default: ```3600```
+
+The number of seconds after an issued access token is not considered valid. Can be overwritten on a grant type basis.
+
+### ```limit_clients_to_grants```
+options: ```true``` or ```false```
+
+default: ```false```
+
+This options sets wether or not a client is limited to specific grant types for obtaining an access token. The ```oauth_client_grants``` table regulates which clients can use which grant types.
+
+### ```limit_clients_to_scopes```
+options: ```true``` or ```false```
+
+default: ```false```
+
+This options sets which clients can use which scopes. It is useful for allowing different grades of permissions to different clients. The ```oauth_client_scopes``` table regulates which clients can use which scopes.
+
+### ```limit_scopes_to_grants```
+options: ```true``` or ```false```
+
+default: ```false```
+
+This options allows the use of certain scopes only when required with the appropriate grant type. this is due to the fact that different grant types have different grades of security. For example, a highly permissive scope should be allowed only to clients you trust or can request an access token securely.
+The ```oauth_grant_scopes``` table regulates which grant types can use which scopes.
+
+### ```http_headers_only```
+options: ```true``` or ```false```
+
+default: ```false```
+
+This options tells the resource server where to check for the access token. If set to true only the http headers will be checked.
