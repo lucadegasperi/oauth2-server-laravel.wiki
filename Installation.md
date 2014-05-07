@@ -41,4 +41,4 @@ To make your life easier, this package comes with a sample controller you can us
 php artisan oauth2-server:controller
 ```
 ***
-[&larr; Home](https://github.com/lucadegasperi/oauth2-server-laravel/wiki) | [Configuration &rarr;](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration)
+[&larr; Home](https://github.com/lucadegasperi/oauth2-server-laravel/wiki) | [Configuration &rarr;](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options)
