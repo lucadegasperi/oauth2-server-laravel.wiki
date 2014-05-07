@@ -1,12 +1,10 @@
-## With Laravel Package Installer
-
 The easiest way to install this package is via [Laravel Package Installer](https://github.com/rtablada/package-installer), this will set all the service providers and aliases for you. Run this artisan command to install the package:
 
 ```
 php artisan package:install lucadegasperi/oauth2-server-laravel
 ```
 
-## Manual Install
+### Manual Install
 
 alternatively, you can manually install the package via composer. add the following line to your composer.json file:
 
@@ -22,4 +20,28 @@ Add this line of code to the ```providers``` array located in your ```app/config
 And this lines to the ```aliases``` array:
 ```php
 'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\AuthorizerFacade',
+```
+
+In order this package, publish its configuration first
+
+```
+php artisan config:publish lucadegasperi/oauth2-server-laravel
+```
+
+Afterwards edit the file ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.php``` to suit your needs. A description of the configuration fields is [described below](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration).
+
+### Migrations
+
+This package comes with all the database tables you need to run a full featured OAuth 2.0 server. Run the migrations command to get them into your application installation
+
+```
+php artisan oauth2-server:migrations
+```
+
+### Sample Controller
+
+To make your life easier, this package comes with a sample controller you can use to get started with your OAuth 2.0 Server. The ```controller``` command will publish the controller into your ```app/controllers``` directory.
+
+```
+php artisan oauth2-server:controller
 ```
