@@ -22,13 +22,14 @@ And this lines to the ```aliases``` array:
 'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\AuthorizerFacade',
 ```
 
-In order this package, publish its configuration first
+### Configuration Publishing
+In order to customize the behavior of this package, a configuration file to publish is provided to you.
 
 ```
 php artisan config:publish lucadegasperi/oauth2-server-laravel
 ```
 
-Afterwards edit the file ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.php``` to suit your needs. A description of the configuration fields is [described below](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration).
+Afterwards you can edit the file ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.php``` to suit your needs. A description of the configuration fields is [described below](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration).
 
 ### Migrations
 
