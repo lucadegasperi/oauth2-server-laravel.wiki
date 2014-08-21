@@ -1,6 +1,12 @@
 This wiki will guide you trough all the things you need to successfully integrate an OAuth 2.0 compliant server into your Laravel applications. Let's begin!
 
-1. [Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Installation)
+###Getting Started
+1. [Introduction](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Introduction)
+2. [Terminology](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Terminology)
+3. [Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Installation)
+
+###Authorization Server
+1. [Choosing a Grant Type]
 2. [Configuration Options](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options)
 3. [Securing your API endpoints](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints)
     1. [Defining scopes](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#defining-scopes)
