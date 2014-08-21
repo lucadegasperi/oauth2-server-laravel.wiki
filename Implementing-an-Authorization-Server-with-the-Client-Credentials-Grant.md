@@ -1,5 +1,5 @@
 ##Setup
-> To enable this grant add the following to the ```app/config/oauth2.php``` configuration file
+To enable this grant add the following to the ```app/config/oauth2.php``` configuration file
 > ```php
 > 'grant_types' => [
 >     'client_credentials' => [
