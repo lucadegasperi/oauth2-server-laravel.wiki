@@ -6,7 +6,7 @@ This wiki will guide you trough all the things you need to successfully integrat
 3. [Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Installation)
 
 ###Authorization Server
-1. [Choosing a Grant Type]
+1. [Choosing a Grant Type](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Choosing-a-Grant-Type)
 2. [Configuration Options](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options)
 3. [Securing your API endpoints](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints)
     1. [Defining scopes](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#defining-scopes)
