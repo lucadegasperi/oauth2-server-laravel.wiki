@@ -18,6 +18,6 @@ This wiki will guide you trough all the things you need to successfully integrat
 
 ### Resource Server
 1. [Securing your API endpoints](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints)
-2. [Defining scopes](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#defining-scopes)
-3. [Checking the access token](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#checking-the-access-token)
-4. [Checking the scopes](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#checking-the-scopes)
+    2. [Defining scopes](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#defining-scopes)
+    3. [Checking the access token](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#checking-the-access-token)
+    4. [Checking the scopes](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints#checking-the-scopes)
