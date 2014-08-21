@@ -9,7 +9,7 @@ This wiki will guide you trough all the things you need to successfully integrat
 ###Authorization Server
 1. [Choosing a Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Choosing-a-Grant)
 2. Implementing an Authorization Server
-    1. With the Client Credentials Grant
+    1. [With the Client Credentials Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Implementing-an-Authorization-Server-With-the-Client-Credentials-Grant)
 2. Password grant type
 3. Auth Code grant type
 4. Client Credentials grant type
