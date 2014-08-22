@@ -17,8 +17,8 @@
 
 3. Finally set up a route to respond to the incoming access token requests.
 
-```php
-Route::post('oauth/access_token', function() {
-    return Response::json(Authorizer::issueAccessToken());
-});
-```
+> ```php
+> Route::post('oauth/access_token', function() {
+>     return Response::json(Authorizer::issueAccessToken());
+> });
+> ```
