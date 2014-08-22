@@ -3,7 +3,7 @@ The file in ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.ph
 ### ```grant_types```
 options: ```array```
 
-An array of grant types supported by the authorization server to obtain an access token. See [Issuing access tokens](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Issuing-access-tokens) for how to configure and use the different grant types
+An array of grant types supported by the authorization server to obtain an access token. See [Issuing access tokens](https://github.com/lucadegasperi/oauth2-server-laravel/wiki#authorization-server) for how to configure and use the different grant types.
 
 ### ```state_param```
 options: ```true``` or ```false```
