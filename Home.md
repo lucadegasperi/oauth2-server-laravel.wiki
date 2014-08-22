@@ -12,7 +12,7 @@ This wiki will guide you trough all the things you need to successfully integrat
     1. [With the Client Credentials Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Implementing-an-Authorization-Server-With-the-Client-Credentials-Grant)
     2. [With the Password Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Implementing-an-Authorization-Server-with-the-Password-Grant)
     3. [With the Auth Code Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Implementing-an-Authorization-Server-with-the-Auth-Code-Grant)
-    4. Refresh Token grant type
+    4. [With the Refresh Token Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Implementing-an-Authorization-Server-with-the-Refresh-Token-Grant)
 3. Extending the server
     1. Using a different storage
     2. Creating your own grant type
