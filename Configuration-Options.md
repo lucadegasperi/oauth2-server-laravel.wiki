@@ -5,6 +5,13 @@ options: ```array```
 
 An array of grant types supported by the authorization server to obtain an access token. See [Issuing access tokens](https://github.com/lucadegasperi/oauth2-server-laravel/wiki#authorization-server) for how to configure and use the different grant types.
 
+### ```token_type```
+options: ```string```
+
+default: ```League\OAuth2\Server\TokenType\Bearer```
+
+This options informs the authorization server how the returned tokens should be formatted.
+
 ### ```state_param```
 options: ```true``` or ```false```
 
