@@ -1,5 +1,5 @@
 ##Setup
-To enable this grant add the following to the ```app/config/oauth2.php``` configuration file
+1. To enable this grant add the following to the ```app/config/lucadegasperi/oauth2-server-laravel/oauth2.php``` configuration file
 > ```php
 > 'grant_types' => [
 >     'client_credentials' => [
@@ -9,4 +9,14 @@ To enable this grant add the following to the ```app/config/oauth2.php``` config
 > ]
 > ```
 
-##Implementation
+
+2. Next add a couple of ```clients``` to the ```oauth_clients``` table.
+
+
+3. Finally set up a route to respond to the incoming access token requests.
+
+```php
+Route::post('oauth/access_token', function() {
+    return Response::json(Authorizer::issueAccessToken());
+});
+```
