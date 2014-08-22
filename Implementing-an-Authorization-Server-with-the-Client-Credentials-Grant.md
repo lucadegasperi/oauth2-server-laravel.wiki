@@ -1,4 +1,3 @@
-##Setup
 1. To enable this grant add the following to the ```app/config/lucadegasperi/oauth2-server-laravel/oauth2.php``` configuration file
 > ```php
 > 'grant_types' => [
