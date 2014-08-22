@@ -23,7 +23,6 @@
 > ```php
 > Route::post('oauth/authorize', ['before' => 'csrf|check-authorization-params|auth', function() {
 > 
->     // display a form where the user can authorize the client to access it's data
 >     $params['user_id'] = Auth::user()->id;
 >
 >     $redirectUri = '';
