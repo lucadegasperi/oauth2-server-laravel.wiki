@@ -1,3 +1,4 @@
+[Table of Contents](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/)
 ###Getting Started
 1. [Introduction](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Introduction)
 2. [Terminology](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Terminology)
@@ -13,7 +14,7 @@
     4. [With the Refresh Token Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Implementing-an-Authorization-Server-with-the-Refresh-Token-Grant)
 3. Extending the server
     1. Using a different storage
-    2. Creating your own grant type
+    2. [Creating your own grant type](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Creating-your-own-custom-Grant)
 
 ### Resource Server
 1. [Securing your API endpoints](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Securing-your-API-endpoints)
