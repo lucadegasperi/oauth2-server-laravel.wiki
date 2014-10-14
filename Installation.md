@@ -26,7 +26,7 @@ In order to customize the behavior of this package, a configuration file to publ
 php artisan config:publish lucadegasperi/oauth2-server-laravel
 ```
 
-Afterwards you can edit the file ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.php``` to suit your needs. A description of the configuration fields is [described here](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration).
+Afterwards you can edit the file ```app/config/packages/lucadegasperi/oauth2-server-laravel/oauth2.php``` to suit your needs. A description of the configuration fields is [described here](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options).
 
 ### Migrations
 
