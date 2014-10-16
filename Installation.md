@@ -6,7 +6,7 @@ Composer is the recommended way to install this package. Add the following line 
 
 Then run ```composer update``` to get the package.
 
-If it fails set the ```minimum-stability``` flag to ```dev``` in your ```composer.json``` file.
+> **Note:** If installation fails set ```"minimum-stability": "dev"``` in your ```composer.json``` file.
 
 Once composer has installed the package add this line of code to the ```providers``` array located in your ```app/config/app.php``` file:
 ```php
