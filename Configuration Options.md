@@ -24,7 +24,7 @@ options: ```true``` or ```false```
 
 default: ```false```
 
-Wether or not the scope parameter is required in the query string. The scope(s) reflects the type of permission the client wants to access on user's behalf. See [Defining Scopes] for how to use scopes.
+Whether or not the scope parameter is required in the query string. The scope(s) reflects the type of permission the client wants to access on user's behalf. See [Defining Scopes] for how to use scopes.
 
 
 ### ```scope_delimiter```
@@ -55,7 +55,7 @@ options: ```true``` or ```false```
 
 default: ```false```
 
-This options sets wether or not a client is limited to specific grant types for obtaining an access token. The ```oauth_client_grants``` table regulates which clients can use which grant types.
+This options sets whether or not a client is limited to specific grant types for obtaining an access token. The ```oauth_client_grants``` table regulates which clients can use which grant types.
 
 ### ```limit_clients_to_scopes```
 options: ```true``` or ```false```
