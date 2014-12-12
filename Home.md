@@ -1,4 +1,4 @@
-This wiki will guide you trough all the things you need to successfully integrate an OAuth 2.0 compliant server into your Laravel applications. Let's begin!
+This wiki will guide you through all the things you need to successfully integrate an OAuth 2.0 compliant server into your Laravel applications. Let's begin!
 
 ###Getting Started
 1. [Introduction](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Introduction)
