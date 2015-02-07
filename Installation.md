@@ -39,8 +39,12 @@ This will catch any OAuth error and respond appropriately.
 
 In order to make some the authorization and resource server work correctly with Laravel5, remove the ```Test\Http\Middleware\VerifyCsrfToken``` line from the ```$middleware``` array and place it in the ```$routeMiddleware``` array like this: ```'csrf' => 'Test\Http\Middleware\VerifyCsrfToken',```
 
- > **Note:** remember to add the csrf middleware manually on any route where it's appropriate.
+> **Note:** remember to add the csrf middleware manually on any route where it's appropriate.
 
+### Migrations and Configuration Publishing
+Run ```php artisan vendor:publish``` to publish this package configuration and migrations. Afterwards you can edit the file ```config/oauth2.php``` to suit your needs.
+
+> **Note:** migrations are only published, remember to run them when ready.
 
 
 ## Laravel 4+ Only
