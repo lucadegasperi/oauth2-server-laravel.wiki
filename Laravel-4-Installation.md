@@ -1,20 +1,10 @@
 Composer is the recommended way to install this package. Add the following line to your ```composer.json``` file:
 
-#### Laravel 5+
-```javascript
-"lucadegasperi/oauth2-server-laravel": "4.*"
-```
-
-#### Laravel 4+
 ```javascript
 "lucadegasperi/oauth2-server-laravel": "3.*"
 ```
 
-***
-
-
 Then run ```composer update``` to get the package.
-
 
 
 > **Note:** If installation fails set ```"minimum-stability": "dev"``` in your ```composer.json``` file.
@@ -29,25 +19,6 @@ And this lines to the ```aliases``` array:
 ```php
 'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\AuthorizerFacade',
 ```
-
-## Laravel 5+ Only
-Add the following line to your ```app/Http/Kernel.php``` file in the ```$middleware``` array
-```php
-'LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware'
-```
-This will catch any OAuth error and respond appropriately.
-
-In order to make some the authorization and resource server work correctly with Laravel5, remove the ```Test\Http\Middleware\VerifyCsrfToken``` line from the ```$middleware``` array and place it in the ```$routeMiddleware``` array like this: ```'csrf' => 'Test\Http\Middleware\VerifyCsrfToken',```
-
-> **Note:** remember to add the csrf middleware manually on any route where it's appropriate.
-
-### Migrations and Configuration Publishing
-Run ```php artisan vendor:publish``` to publish this package configuration and migrations. Afterwards you can edit the file ```config/oauth2.php``` to suit your needs.
-
-> **Note:** migrations are only published, remember to run them when ready.
-
-
-## Laravel 4+ Only
 
 ### Configuration Publishing
 In order to customize the behavior of this package, a configuration file to publish is provided to you.
