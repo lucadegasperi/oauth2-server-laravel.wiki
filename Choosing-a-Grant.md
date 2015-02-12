@@ -67,10 +67,15 @@ The purpose of the implicit grant is for use by clients which are not capable of
 >     'password' => [
 >         'class' => '\League\OAuth2\Server\Grant\PasswordGrant',
 >         'callback' => function($username, $password) {
->             return Auth::validate([
+>             if( Auth::validate([
 >                 'email'    => $username,
 >                 'password' => $password,
->             ]);
+>             ])){
+                  $user = \App\User::where('email',$username)->first();
+                  return $user->id;
+              } else {
+                  return false;
+              }
 >         },
 >         'access_token_ttl' => 3600
 >     ]
