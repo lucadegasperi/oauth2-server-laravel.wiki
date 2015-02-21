@@ -28,7 +28,7 @@ Add the following line to your ```app/Http/Kernel.php``` file in the ```$middlew
 ```
 This will catch any OAuth error and respond appropriately.
 
-In order to make some the authorization and resource server work correctly with Laravel5, remove the ```Test\Http\Middleware\VerifyCsrfToken``` line from the ```$middleware``` array and place it in the ```$routeMiddleware``` array like this: ```'csrf' => 'Test\Http\Middleware\VerifyCsrfToken',```
+In order to make some the authorization and resource server work correctly with Laravel5, remove the ```App\Http\Middleware\VerifyCsrfToken``` line from the ```$middleware``` array and place it in the ```$routeMiddleware``` array like this: ```'csrf' => 'App\Http\Middleware\VerifyCsrfToken',```
 
 > **Note:** remember to add the csrf middleware manually on any route where it's appropriate.
 
