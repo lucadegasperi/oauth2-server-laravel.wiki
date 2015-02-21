@@ -1,7 +1,7 @@
 Composer is the recommended way to install this package. Add the following line to your ```composer.json``` file:
 
 ```javascript
-"lucadegasperi/oauth2-server-laravel": "4.*"
+"lucadegasperi/oauth2-server-laravel": "4.0.x@dev"
 ```
 
 
