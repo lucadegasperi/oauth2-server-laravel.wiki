@@ -11,7 +11,7 @@ Then run ```composer update``` to get the package.
 
 > **Note:** If installation fails set ```"minimum-stability": "dev"``` in your ```composer.json``` file.
 
-Once composer has installed the package add this line of code to the ```providers``` array located in your ```app/config/app.php``` file:
+Once composer has installed the package add this line of code to the ```providers``` array located in your ```config/app.php``` file:
 ```php
 'LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider',
 'LucaDegasperi\OAuth2Server\OAuth2ServerServiceProvider',
