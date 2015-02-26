@@ -2,7 +2,7 @@
 ###Getting Started
 1. [Introduction](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Introduction)
 2. [Terminology](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Terminology)
-3. [Laravel 44 Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Laravel-4-Installation)
+3. [Laravel 4 Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Laravel-4-Installation)
 4. [Laravel 5 Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Laravel-5-Installation)
 5. [Configuration Options](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options)
 
