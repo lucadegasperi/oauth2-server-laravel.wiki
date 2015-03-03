@@ -36,3 +36,39 @@ In order to make some the authorization and resource server work correctly with 
 Run ```php artisan vendor:publish``` to publish this package configuration and migrations. Afterwards you can edit the file ```config/oauth2.php``` to suit your needs.
 
 > **Note:** migrations are only published, remember to run them when ready.
+
+### Command to Create ClientID and ClientSecret
+
+Register the command with your `app/Http/Kernel.php`
+
+~~~
+<?php namespace App\Console;
+
+use Illuminate\Console\Scheduling\Schedule;
+use Illuminate\Foundation\Console\Kernel as ConsoleKernel;
+
+class Kernel extends ConsoleKernel {
+
+	protected $commands = [
+		'App\Console\Commands\Inspire',
+		'LucaDegasperi\OAuth2Server\Console\ClientCreatorCommand',
+	];
+
+	protected function schedule(Schedule $schedule)
+	{
+		$schedule->command('inspire')
+				 ->hourly();
+	}
+
+}
+~~~
+
+And then you can run a command to generate clientIDs and clientSecrets
+
+~~~
+vagrant@homestead:~/Code/resource.dev$ php artisan oauth2-server:create-client foo@foo.com
+Client created successfully
+Client Name: foo@foo.com
+Client ID: rXRKx1DIff5i4JWp
+Client Secret: VWRR2X9zowtxb676FnIVz1bA98oBKhYX
+~~~
