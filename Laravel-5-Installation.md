@@ -39,7 +39,7 @@ Run ```php artisan vendor:publish``` to publish this package configuration and m
 
 ### Command to Create ClientID and ClientSecret
 
-Register the command with your `app/Http/Kernel.php`
+Register the command with your `app/Console/Kernel.php`
 
 ~~~
 <?php namespace App\Console;
