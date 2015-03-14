@@ -63,6 +63,13 @@ class Kernel extends ConsoleKernel {
 }
 ~~~
 
+
+Run migration to create required tables
+
+~~~
+php artisan migrate
+~~~
+
 And then you can run a command to generate clientIDs and clientSecrets
 
 ~~~
