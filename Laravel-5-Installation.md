@@ -37,6 +37,12 @@ Run ```php artisan vendor:publish``` to publish this package configuration and m
 
 > **Note:** migrations are only published, remember to run them when ready.
 
+Run migration to create required tables
+
+~~~
+php artisan oauth2-server:migrations
+~~~
+
 ### Command to Create ClientID and ClientSecret
 
 Register the command with your `app/Console/Kernel.php`
@@ -63,12 +69,6 @@ class Kernel extends ConsoleKernel {
 }
 ~~~
 
-
-Run migration to create required tables
-
-~~~
-php artisan oauth2-server:migrations
-~~~
 
 And then you can run a command to generate clientIDs and clientSecrets
 
