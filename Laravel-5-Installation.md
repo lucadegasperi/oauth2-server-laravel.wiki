@@ -67,7 +67,7 @@ class Kernel extends ConsoleKernel {
 Run migration to create required tables
 
 ~~~
-php artisan migrate
+php artisan oauth2-server:migrations
 ~~~
 
 And then you can run a command to generate clientIDs and clientSecrets
