@@ -6,6 +6,7 @@ This wiki will guide you through all the things you need to successfully integra
 3. [Laravel 4 Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Laravel-4-Installation)
 4. [Laravel 5 Installation](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Laravel-5-Installation)
 5. [Configuration Options](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Configuration-Options)
+6. [Apache ModRewrite](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Apache-ModRewrite)
 
 ###Authorization Server
 1. [Choosing a Grant](https://github.com/lucadegasperi/oauth2-server-laravel/wiki/Choosing-a-Grant)
