@@ -14,7 +14,7 @@
 > ```php
 > Route::get('oauth/authorize', ['before' => 'check-authorization-params|auth', function() {
 >     // display a form where the user can authorize the client to access it's data
->     View::make('oauth/authorization-form', Authorizer::getAuthCodeRequestParams());
+>     return View::make('oauth/authorization-form', Authorizer::getAuthCodeRequestParams());
 > }]);
 > ```
 **Note:** The form you submit should preserve the query string.
