@@ -40,7 +40,7 @@ Run ```php artisan vendor:publish``` to publish this package configuration and m
 Run migration to create required tables
 
 ~~~
-php artisan oauth2-server:migrations
+php artisan migrate
 ~~~
 
 ### Command to Create ClientID and ClientSecret
