@@ -12,7 +12,8 @@
 > ```
 
 
-2. Next add a sample ```client``` to the ```oauth_clients``` table.
+2. Next add a sample ```client``` to the ```oauth_clients``` table.  
+// 
 
 
 3. Finally set up a route to respond to the incoming access token requests.
