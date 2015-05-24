@@ -47,3 +47,6 @@
 >     return Response::json(Authorizer::issueAccessToken());
 > });
 > ```
+
+5. Next add a sample ```client``` to the ```oauth_clients``` table.  
+5.1. And finally add ```redirect_uri``` to the ```oauth_client_endpoints``` table for ```client```.
