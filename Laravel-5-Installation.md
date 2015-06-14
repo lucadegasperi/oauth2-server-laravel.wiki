@@ -1,15 +1,10 @@
 Composer is the recommended way to install this package. Add the following line to your ```composer.json``` file:
 
 ```javascript
-"lucadegasperi/oauth2-server-laravel": "4.0.x@dev"
+"lucadegasperi/oauth2-server-laravel": "~4.0"
 ```
 
-
 Then run ```composer update``` to get the package.
-
-
-
-> **Note:** If installation fails set ```"minimum-stability": "dev"``` in your ```composer.json``` file.
 
 Once composer has installed the package add this line of code to the ```providers``` array located in your ```config/app.php``` file:
 ```php
