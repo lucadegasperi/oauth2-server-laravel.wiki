@@ -14,7 +14,7 @@ Once composer has installed the package add this line of code to the ```provider
 
 And this lines to the ```aliases``` array:
 ```php
-'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\Authorizer',
+'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\AuthorizerFacade',
 ```
 
 Add the following line to your ```app/Http/Kernel.php``` file in the ```$middleware``` array
