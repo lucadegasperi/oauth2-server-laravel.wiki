@@ -11,29 +11,29 @@
 
 2. Create a class with a ```verify``` method where you check if the provided user is a valid one.
 
-```php
-<?php namespace YourAppNamespace;
+> ```php
+> <?php namespace YourAppNamespace;
+> 
+> use Auth;
+> 
+> class Verifier
+> {
+> 	public function verify($username, $password)
+> 	{
+> 		$credentials = [
+>                 	'email'    => $username,
+>                 	'password' => $password,
+> 		];
+> 
+> 		if (Auth::once($credentials)) {
+> 			return Auth::user()->id;
+> 		}
+> 
+> 		return false;
+> 	}
+> }
 
-use Auth;
-
-class Verifier
-{
-	public function verify($username, $password)
-	{
-		$credentials = [
-                    'email'    => $username,
-                    'password' => $password,
-                ];
-
-                if (Auth::once($credentials)) {
-                     return Auth::user()->id;
-                }
-
-                return false;
-	}
-}
-
-``` 
+> ``` 
 
 
 3. Next add a sample ```client``` to the ```oauth_clients``` table.  
