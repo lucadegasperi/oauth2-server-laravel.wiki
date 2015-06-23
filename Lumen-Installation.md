@@ -1,3 +1,8 @@
+Composer is the recommended way to install this package. Add the following line to your composer.json file:
+
+"lucadegasperi/oauth2-server-laravel": "~4.1"
+Then run composer update to get the package.
+
 ### Register package
 
 In your ```bootstrap/app.php``` register service providers
