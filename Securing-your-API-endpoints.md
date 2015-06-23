@@ -6,20 +6,20 @@ When a client asks for an access token he'll pass the scopes he needs in order t
 > Using scopes is optional, but any non trivial application will benefit from them.
 
 ### Checking the access token
-When requesting the resources of a protected endpoint the client should send an access token (previously issued to it) and the endpoint should check its validity. This is achieved by using the ```oauth``` before filter on any route of your API you want to protect with OAuth.
+When requesting the resources of a protected endpoint the client should send an access token (previously issued to it) and the endpoint should check its validity. This is achieved by using the ```oauth``` middleware on any route of your API you want to protect with OAuth.
 
 ```php
-Route::get('protected-resource', ['before' => 'oauth', function() {
+Route::get('protected-resource', ['middleware' => 'oauth', function() {
     // return the protected resource
 }]);
 ```
-This filter will allow the access to the protected resource to any client with a valid access token. It will also send the client an error if he hasn't provided a valid access token. If you want to limit the access to the resource only to clients with certain permissions, here's where scopes come in handy.
+This middleware will allow the access to the protected resource to any client with a valid access token. It will also send the client an error if he hasn't provided a valid access token. If you want to limit the access to the resource only to clients with certain permissions, here's where scopes come in handy.
 
 ### Checking the scopes
-Every access token is tied to the client, the resource owner and the scopes it can access. To check if the client can access a resource with its permission, use the ```oauth``` filter with the optional arguments. This will check the validity of the access token and the permissions.
+Every access token is tied to the client, the resource owner and the scopes it can access. To check if the client can access a resource with its permission, use the ```oauth``` middleware with the optional arguments. This will check the validity of the access token and the permissions.
 
 ```php
-Route::get('protected-resource', ['before' => 'oauth:scope1,scope2', function() {
+Route::get('protected-resource', ['middleware' => 'oauth:scope1,scope2', function() {
     // return the protected resource
 }]);
 ```
