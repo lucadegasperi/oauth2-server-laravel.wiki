@@ -1,0 +1,37 @@
+### Register package
+
+In your ```bootstrap/app.php``` register service providers
+
+```
+$app->register('LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider');
+$app->register('LucaDegasperi\OAuth2Server\Lumen\OAuth2ServerServiceProvider');
+```
+
+... and middleware
+
+```
+$app->middleware([
+    'LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware'
+]);
+```
+
+... and route middleware
+
+```
+$app->routeMiddleware([
+    'check-authorization-params' => 'LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware',
+    'csrf' => 'Laravel\Lumen\Http\Middleware\VerifyCsrfToken',
+    'oauth' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware',
+    'oauth-owner' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthOwnerMiddleware'
+]);
+```
+
+### Copy config
+
+Copy ```vendor/lucadegasperi/oauth2-server-laravel/config/oauth2.php``` to your own config folder (```config/oauth2.php``` in your project root). It has to be the correct config folder as it is registered using ```$app->configure()```.
+
+### Migrate
+
+Run ```php artisan migrate --path=vendor/lucadegasperi/oauth2-server-laravel/migrations```
+
+If you get an error saying the Config class can not be found, add ```class_alias('Illuminate\Support\Facades\Config', 'Config');``` to your ```bootstrap/app.php``` file and uncomment ```$app->withFacades();``` temporarily to import the migrations.
