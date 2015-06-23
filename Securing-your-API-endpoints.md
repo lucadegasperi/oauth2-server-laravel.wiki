@@ -23,4 +23,4 @@ Route::get('protected-resource', ['middleware' => 'oauth:scope1,scope2', functio
     // return the protected resource
 }]);
 ```
-When at least one of the scope doesn't match the permissions the client has, the filter will return an error to the client, informing it that it doesn't have the required permissions to access the endpoint.
+When at least one of the scope doesn't match the permissions the client has, the middleware will return an error to the client, informing it that it doesn't have the required permissions to access the endpoint.
