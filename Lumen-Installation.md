@@ -1,6 +1,6 @@
 Composer is the recommended way to install this package. Add the following line to your composer.json file:
 
-```
+```php
 "lucadegasperi/oauth2-server-laravel": "~4.1"
 ```
 Then run composer update to get the package.
@@ -9,14 +9,14 @@ Then run composer update to get the package.
 
 In your ```bootstrap/app.php``` register service providers
 
-```
+```php
 $app->register('LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider');
 $app->register('LucaDegasperi\OAuth2Server\Lumen\OAuth2ServerServiceProvider');
 ```
 
 ... and middleware
 
-```
+```php
 $app->middleware([
     'LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware'
 ]);
@@ -24,7 +24,7 @@ $app->middleware([
 
 ... and route middleware
 
-```
+```php
 $app->routeMiddleware([
     'check-authorization-params' => 'LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware',
     'csrf' => 'Laravel\Lumen\Http\Middleware\VerifyCsrfToken',
