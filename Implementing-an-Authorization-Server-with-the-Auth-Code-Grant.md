@@ -12,7 +12,7 @@
 
 2. Set up a route to respond to the incoming auth code requests
 > ```php
-> Route::get('oauth/authorize', ['middleware' => 'check-authorization-params|auth', function() {
+> Route::get('oauth/authorize', ['middleware' => ['check-authorization-params', 'auth'], function() {
 >     // display a form where the user can authorize the client to access it's data
 >     return View::make('oauth/authorization-form', Authorizer::getAuthCodeRequestParams());
 > }]);
@@ -21,7 +21,7 @@
 
 3. Set up a route to respond to the form being posted
 > ```php
-> Route::post('oauth/authorize', ['middleware' => 'csrf|check-authorization-params|auth', function() {
+> Route::post('oauth/authorize', ['middleware' => ['csrf', 'check-authorization-params', 'auth'], function() {
 > 
 >     $params['user_id'] = Auth::user()->id;
 >
