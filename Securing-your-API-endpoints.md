@@ -19,7 +19,7 @@ This middleware will allow the access to the protected resource to any client wi
 Every access token is tied to the client, the resource owner and the scopes it can access. To check if the client can access a resource with its permission, use the ```oauth``` middleware with the optional arguments. This will check the validity of the access token and the permissions.
 
 ```php
-Route::get('protected-resource', ['middleware' => 'oauth:scope1,scope2', function() {
+Route::get('protected-resource', ['middleware' => 'oauth:scope1+scope2', function() {
     // return the protected resource
 }]);
 ```
