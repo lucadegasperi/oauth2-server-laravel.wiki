@@ -1,7 +1,7 @@
 Composer is the recommended way to install this package. Add the following line to your composer.json file:
 
 ```php
-"lucadegasperi/oauth2-server-laravel": "~4.1"
+"lucadegasperi/oauth2-server-laravel": "~4.1@dev"
 ```
 Then run composer update to get the package.
 
