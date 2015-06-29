@@ -12,17 +12,41 @@
 
 2. Set up a route to respond to the incoming auth code requests
 > ```php
-> Route::get('oauth/authorize', ['middleware' => ['check-authorization-params', 'auth'], function() {
+> Route::get('oauth/authorize', ['as' => 'oauth.authorize.get','middleware' => ['check-authorization-params', 'auth'], function() {
 >     // display a form where the user can authorize the client to access it's data
->     return View::make('oauth/authorization-form', Authorizer::getAuthCodeRequestParams());
+>    $authParams = Authorizer::getAuthCodeRequestParams();
+>    $formParams = array_except($authParams,'client');
+>    $formParams['client_id'] = $authParams['client']->getId();
+>    return View::make('oauth.authorization-form', ['params'=>$formParams,'client'=>$authParams['client']]);
 > }]);
 > ```
 **Note:** The form you submit should preserve the query string.
+**Example of view('oauth.authorization-form'):**
+> ```php
+>@extends('app')
+>@section('content')
+>    {!! Form::open(['method' => 'POST','class'=>'form-horizontal', 'url'=> route('oauth.authorize.post',$params)]) !!}
+>    <div class="form-group">
+>        <dl class="dl-horizontal">
+>            <dt>Client Name</dt>
+>            <dd>{{$client->getName()}}</dd>
+>        </dl>
+>    </div>
+>    {!! Form::hidden('client_id', $params['client_id']) !!}
+>    {!! Form::hidden('redirect_uri', $params['redirect_uri']) !!}
+>    {!! Form::hidden('response_type', $params['response_type']) !!}
+>    {!! Form::hidden('state', $params['state']) !!}
+>    {!! Form::submit('Approve', ['name'=>'approve', 'value'=>1, 'class'=>'btn btn-success']) !!}
+>    {!! Form::submit('Deny', ['name'=>'deny', 'value'=>1, 'class'=>'btn bg-danger']) !!}
+>    {!! Form::close() !!}
+>@endsection
+> ```
 
 3. Set up a route to respond to the form being posted
 > ```php
-> Route::post('oauth/authorize', ['middleware' => ['csrf', 'check-authorization-params', 'auth'], function() {
+> Route::post('oauth/authorize', ['as' => 'oauth.authorize.post','middleware' => ['csrf', 'check-authorization-params', 'auth'], function() {
 > 
+>     $params = Authorizer::getAuthCodeRequestParams();
 >     $params['user_id'] = Auth::user()->id;
 >
 >     $redirectUri = '';
