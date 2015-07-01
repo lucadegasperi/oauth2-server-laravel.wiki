@@ -39,6 +39,6 @@ Copy ```vendor/lucadegasperi/oauth2-server-laravel/config/oauth2.php``` to your 
 
 ### Migrate
 
-Run ```php artisan migrate --path=vendor/lucadegasperi/oauth2-server-laravel/migrations```
+Run ```php artisan migrate --path=vendor/lucadegasperi/oauth2-server-laravel/database/migrations```
 
 If you get an error saying the Config class can not be found, add ```class_alias('Illuminate\Support\Facades\Config', 'Config');``` to your ```bootstrap/app.php``` file and uncomment ```$app->withFacades();``` temporarily to import the migrations.
