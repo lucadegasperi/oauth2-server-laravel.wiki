@@ -42,7 +42,3 @@ Copy ```vendor/lucadegasperi/oauth2-server-laravel/config/oauth2.php``` to your 
 Uncomment ```$app->withEloquent();``` and run ```php artisan migrate --path=vendor/lucadegasperi/oauth2-server-laravel/database/migrations```.
 
 If you get an error saying the Config class can not be found, add ```class_alias('Illuminate\Support\Facades\Config', 'Config');``` to your ```bootstrap/app.php``` file and uncomment ```$app->withFacades();``` temporarily to import the migrations.
-
-### Seeding
-
-To fill the database with some examples, copy the seeds from `vendor/lucadegasperi/oauth2-server-laravel/database/seeds` to your root seed folder `database/seeds` and run it using ```php artisan db:seed```.
