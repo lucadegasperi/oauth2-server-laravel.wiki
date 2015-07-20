@@ -12,7 +12,7 @@ Once composer has installed the package add this line of code to the ```provider
 'LucaDegasperi\OAuth2Server\OAuth2ServerServiceProvider',
 ```
 
-And this lines to the ```aliases``` array:
+Add this line to the ```aliases``` array:
 ```php
 'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\AuthorizerFacade',
 ```
