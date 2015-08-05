@@ -3,46 +3,22 @@
 > 'grant_types' => [
 >     'password' => [
 >         'class' => '\League\OAuth2\Server\Grant\PasswordGrant',
->         'callback' => '\YourAppNamespace\Verifier@verify',
+>         'callback' => function($username, $password) {
+>             // return an user ID if valid, otherwise return false
+>         },
 >         'access_token_ttl' => 3600
 >     ]
 > ]
 > ```
 
-2. Create a class with a ```verify``` method where you check if the provided user is a valid one.
 
-> ```php
-> <?php namespace YourAppNamespace;
-> 
-> use Auth;
-> 
-> class Verifier
-> {
-> 	public function verify($username, $password)
-> 	{
-> 		$credentials = [
->                 	'email'    => $username,
->                 	'password' => $password,
-> 		];
-> 
-> 		if (Auth::once($credentials)) {
-> 			return Auth::user()->id;
-> 		}
-> 
-> 		return false;
-> 	}
-> }
-
-> ``` 
+2. Next add a sample ```client``` to the ```oauth_clients``` table.
 
 
-3. Next add a sample ```client``` to the ```oauth_clients``` table.  
+3. Finally set up a route to respond to the incoming access token requests.
 
-
-4. Finally set up a route to respond to the incoming access token requests.
-
-> ```php
-> Route::post('oauth/access_token', function() {
->     return Response::json(Authorizer::issueAccessToken());
-> });
-> ```
+```php
+Route::post('oauth/access_token', function() {
+    return Response::json(Authorizer::issueAccessToken());
+});
+```
