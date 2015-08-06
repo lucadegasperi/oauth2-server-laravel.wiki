@@ -8,26 +8,30 @@ If you are using Apache, you might notice that your Authorization headers are no
 
 Open up your .htaccess file in /public and add the following lines of code before the Front Controller block:
 
-    #Authorization Headers
+```
+# Authorization Headers
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+```
+
+Your full `.htaccess` file should look like this after the change:
+
+```
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews
+    </IfModule>
+
+    RewriteEngine On
+
+    # Redirect Trailing Slashes...
+    RewriteRule ^(.*)/$ /$1 [L,R=301]
+    # Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
-
-Your full .htaccess file should look like this after the change:
-
-    <IfModule mod_rewrite.c>
-        <IfModule mod_negotiation.c>
-            Options -MultiViews
-        </IfModule>
-    
-        RewriteEngine On
-    
-        # Redirect Trailing Slashes...
-        RewriteRule ^(.*)/$ /$1 [L,R=301]
-        # Authorization Header
-        RewriteCond %{HTTP:Authorization} .
-        RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
-        # Handle Front Controller...
-        RewriteCond %{REQUEST_FILENAME} !-d
-        RewriteCond %{REQUEST_FILENAME} !-f
-        RewriteRule ^ index.php [L]
-    </IfModule>
+    # Handle Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+```
