@@ -30,8 +30,8 @@ When using the client_credentials grant type, the access token owner and the cli
 
 ### Finding access token owner
 
-```
-Authorizer::getResourceOwnerId()
+```php
+Authorizer::getResourceOwnerId();
 ```
 
-include `use LucaDegasperi\OAuth2Server\Facades\Authorizer;`
+Include `use LucaDegasperi\OAuth2Server\Facades\Authorizer;`.
