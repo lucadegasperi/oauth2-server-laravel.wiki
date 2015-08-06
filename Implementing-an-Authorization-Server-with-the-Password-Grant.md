@@ -1,19 +1,17 @@
-1. To enable this grant add the following to the ```app/config/lucadegasperi/oauth2-server-laravel/oauth2.php``` configuration file.
+1. To enable this grant add the following to the `config/oauth2.php` configuration file.
     ```php
     'grant_types' => [
         'password' => [
             'class' => '\League\OAuth2\Server\Grant\PasswordGrant',
-            'callback' => '\YourAppNamespace\Verifier@verify',
+            'callback' => '\App\Verifier@verify',
             'access_token_ttl' => 3600
         ]
     ]
     ```
 
-2. Create a class with a ```verify``` method where you check if the provided user is a valid one.
+2. Create a class with a `verify` method where you check if the provided user is a valid one.
 
     ```php
-    <?php namespace App;
-    
     use Illuminate\Support\Facades\Auth;
     
     class Verifier
