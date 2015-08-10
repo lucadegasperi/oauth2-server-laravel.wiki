@@ -23,7 +23,6 @@
     
 **Note:** The form you submit should preserve the query string.
 **Example of view('oauth.authorization-form'):**
-
      ```php
     @extends('layouts.default')
     
