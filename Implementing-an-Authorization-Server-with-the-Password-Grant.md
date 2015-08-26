@@ -14,7 +14,7 @@
     ```php
     use Illuminate\Support\Facades\Auth;
     
-    class PasswordVerifier
+    class PasswordGrantVerifier
     {
       public function verify($username, $password)
       {
