@@ -3,7 +3,7 @@
     'grant_types' => [
         'password' => [
             'class' => '\League\OAuth2\Server\Grant\PasswordGrant',
-            'callback' => '\App\Verifier@verify',
+            'callback' => '\App\PasswordVerifier@verify',
             'access_token_ttl' => 3600
         ]
     ]
@@ -14,7 +14,7 @@
     ```php
     use Illuminate\Support\Facades\Auth;
     
-    class Verifier
+    class PasswordVerifier
     {
       public function verify($username, $password)
       {
