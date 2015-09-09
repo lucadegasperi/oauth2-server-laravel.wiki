@@ -1,7 +1,7 @@
 Composer is the recommended way to install this package. Add the following line to your ```composer.json``` file:
 
 ```bash
-"lucadegasperi/oauth2-server-laravel": "5.0.*@dev"
+"lucadegasperi/oauth2-server-laravel": "5.0.*"
 ```
 
 Then run ```composer update``` to get the package.
