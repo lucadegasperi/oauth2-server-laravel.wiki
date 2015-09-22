@@ -4,17 +4,17 @@ Composer is the recommended way to install this package. Add the following line 
 "lucadegasperi/oauth2-server-laravel": "5.0.*"
 ```
 
-Then run ```composer update``` to get the package.
+Then run `composer update` to get the package.
 
 Once composer has installed the package add this line of code to the ```providers``` array located in your ```config/app.php``` file:
 ```php
-'LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider',
-'LucaDegasperi\OAuth2Server\OAuth2ServerServiceProvider',
+LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider::class,
+LucaDegasperi\OAuth2Server\OAuth2ServerServiceProvider::class,
 ```
 
-Add this line to the ```aliases``` array:
+Add this line to the `aliases` array:
 ```php
-'Authorizer' => 'LucaDegasperi\OAuth2Server\Facades\Authorizer',
+'Authorizer' => LucaDegasperi\OAuth2Server\Facades\Authorizer::class,
 ```
 
 Add the following line to your ```app/Http/Kernel.php``` file in the ```$middleware``` array
