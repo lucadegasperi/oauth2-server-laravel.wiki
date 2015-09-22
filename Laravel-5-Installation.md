@@ -19,7 +19,7 @@ Add this line to the `aliases` array:
 
 Add the following line to your ```app/Http/Kernel.php``` file in the ```$middleware``` array
 ```php
-'LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware'
+LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware::class
 ```
 This will catch any OAuth error and respond appropriately.
 
