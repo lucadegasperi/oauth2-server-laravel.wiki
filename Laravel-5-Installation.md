@@ -25,19 +25,19 @@ This will catch any OAuth error and respond appropriately.
 
 Then add
 ```php
-'oauth' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware',
-'oauth-user' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthUserOwnerMiddleware',
-'oauth-client' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthClientOwnerMiddleware',
-'check-authorization-params' => 'LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware'
+'oauth' => LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware::class,
+'oauth-user' => LucaDegasperi\OAuth2Server\Middleware\OAuthUserOwnerMiddleware::class,
+'oauth-client' => LucaDegasperi\OAuth2Server\Middleware\OAuthClientOwnerMiddleware::class,
+'check-authorization-params' => LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware::class
 ```
-to the ```$routeMiddleware``` array.
+to the `$routeMiddleware` array.
 
-In order to make some the authorization and resource server work correctly with Laravel5, remove the ```App\Http\Middleware\VerifyCsrfToken``` line from the ```$middleware``` array and place it in the ```$routeMiddleware``` array like this: ```'csrf' => 'App\Http\Middleware\VerifyCsrfToken',```
+In order to make some the authorization and resource server work correctly with Laravel5, remove the `App\Http\Middleware\VerifyCsrfToken` line from the `$middleware` array and place it in the `$routeMiddleware` array like this: `'csrf' => App\Http\Middleware\VerifyCsrfToken::class,`
 
 > **Note:** remember to add the csrf middleware manually on any route where it's appropriate.
 
 ### Migrations and Configuration Publishing
-Run ```php artisan vendor:publish``` to publish this package configuration and migrations. Afterwards you can edit the file ```config/oauth2.php``` to suit your needs.
+Run `php artisan vendor:publish` to publish this package configuration and migrations. Afterwards you can edit the file `config/oauth2.php` to suit your needs.
 
 > **Note:** migrations are only published, remember to run them when ready.
 
