@@ -25,10 +25,10 @@ This will catch any OAuth error and respond appropriately.
 
 Then add
 ```php
-'oauth' => LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware::class,
-'oauth-user' => LucaDegasperi\OAuth2Server\Middleware\OAuthUserOwnerMiddleware::class,
-'oauth-client' => LucaDegasperi\OAuth2Server\Middleware\OAuthClientOwnerMiddleware::class,
-'check-authorization-params' => LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware::class
+'oauth' => \LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware::class,
+'oauth-user' => \LucaDegasperi\OAuth2Server\Middleware\OAuthUserOwnerMiddleware::class,
+'oauth-client' => \LucaDegasperi\OAuth2Server\Middleware\OAuthClientOwnerMiddleware::class,
+'check-authorization-params' => \LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware::class
 ```
 to the `$routeMiddleware` array.
 
