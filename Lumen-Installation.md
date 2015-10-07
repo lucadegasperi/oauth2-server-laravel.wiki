@@ -10,15 +10,15 @@ Then run composer update to get the package.
 In your ```bootstrap/app.php``` register service providers
 
 ```php
-$app->register('LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider');
-$app->register('LucaDegasperi\OAuth2Server\Lumen\OAuth2ServerServiceProvider');
+$app->register(\LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider::class);
+$app->register(\LucaDegasperi\OAuth2Server\Lumen\OAuth2ServerServiceProvider::class);
 ```
 
 ... and middleware
 
 ```php
 $app->middleware([
-    'LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware'
+    \LucaDegasperi\OAuth2Server\Middleware\OAuthExceptionHandlerMiddleware::class
 ]);
 ```
 
@@ -26,10 +26,10 @@ $app->middleware([
 
 ```php
 $app->routeMiddleware([
-    'check-authorization-params' => 'LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware',
-    'csrf' => 'Laravel\Lumen\Http\Middleware\VerifyCsrfToken',
-    'oauth' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware',
-    'oauth-owner' => 'LucaDegasperi\OAuth2Server\Middleware\OAuthOwnerMiddleware'
+    'check-authorization-params' => \LucaDegasperi\OAuth2Server\Middleware\CheckAuthCodeRequestMiddleware::class,
+    'csrf' => \Laravel\Lumen\Http\Middleware\VerifyCsrfToken::class,
+    'oauth' => \LucaDegasperi\OAuth2Server\Middleware\OAuthMiddleware::class,
+    'oauth-owner' => \LucaDegasperi\OAuth2Server\Middleware\OAuthOwnerMiddleware::class
 ]);
 ```
 
