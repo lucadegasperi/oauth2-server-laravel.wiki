@@ -11,7 +11,7 @@ In your ```bootstrap/app.php``` register service providers
 
 ```php
 $app->register(\LucaDegasperi\OAuth2Server\Storage\FluentStorageServiceProvider::class);
-$app->register(\LucaDegasperi\OAuth2Server\Lumen\OAuth2ServerServiceProvider::class);
+$app->register(\LucaDegasperi\OAuth2Server\OAuth2ServerServiceProvider::class);
 ```
 
 ... and middleware
